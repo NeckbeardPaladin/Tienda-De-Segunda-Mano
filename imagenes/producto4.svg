@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Chaqueta de Cuero">
+  <rect width="400" height="300" fill="#f8ece4"/>
+  <path d="M128 70l72 22 72-22 36 42v118H92V112z" fill="#6d3b2a"/>
+  <path d="M200 92v138" stroke="#3e2419" stroke-width="8"/>
+  <path d="M128 70c18 28 54 34 72 22 18 12 54 6 72-22" fill="#4a2a1e"/>
+  <circle cx="176" cy="168" r="6" fill="#e67e22"/>
+  <circle cx="176" cy="192" r="6" fill="#e67e22"/>
+</svg>

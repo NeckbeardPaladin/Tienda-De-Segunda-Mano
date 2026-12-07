@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Reloj Inteligente">
+  <rect width="400" height="300" fill="#f4eee6"/>
+  <rect x="168" y="38" width="64" height="36" rx="10" fill="#7f8c8d"/>
+  <rect x="168" y="226" width="64" height="36" rx="10" fill="#7f8c8d"/>
+  <rect x="142" y="70" width="116" height="160" rx="28" fill="#2c3e50"/>
+  <rect x="156" y="86" width="88" height="128" rx="18" fill="#1abc9c"/>
+  <circle cx="200" cy="150" r="28" fill="#ecf0f1"/>
+  <path d="M200 150 L200 128" stroke="#2c3e50" stroke-width="4" stroke-linecap="round"/>
+  <path d="M200 150 L218 150" stroke="#e67e22" stroke-width="4" stroke-linecap="round"/>
+</svg>

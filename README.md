@@ -63,41 +63,32 @@ Proyecto_Tienda_Segunda_Mano_Fixed/
 
 ## 🚀 Cómo Instalar y Ejecutar
 
-### Opción 1: Abrir directamente en el navegador
-1. Descarga o clona este repositorio
-2. Navega hasta la carpeta del proyecto
-3. Abre `Index.html` en tu navegador web preferido
+El sitio usa **Node.js + Express**, **Neon** (PostgreSQL) y se publica en **Render**.
 
-### Opción 2: Usar un servidor local (Recomendado)
+### 1. Base de datos Neon
+1. Crea un proyecto en [Neon](https://console.neon.tech)
+2. Copia el connection string **pooled** (incluye `sslmode=require`)
+3. Crea un archivo `.env` en la raíz:
 
-#### Con Python:
-```bash
-# Python 3
-python -m http.server 8000
-
-# Python 2
-python -m SimpleHTTPServer 8000
 ```
-Luego abre `http://localhost:8000` en tu navegador.
-
-#### Con Node.js (live-server):
-```bash
-# Instalar live-server globalmente
-npm install -g live-server
-
-# Ejecutar en la carpeta del proyecto
-live-server
+DATABASE_URL=postgresql://USER:PASSWORD@HOST/neondb?sslmode=require
+PORT=3000
 ```
 
-#### Con PHP:
+### 2. Correr en local
 ```bash
-php -S localhost:8000
+npm install
+npm start
 ```
+Abre `http://localhost:3000`. Al arrancar, el servidor crea las tablas y carga 4 productos de ejemplo.
 
-### Opción 3: Usar VS Code Live Server
-1. Instala la extensión "Live Server" en VS Code
-2. Haz clic derecho en `Index.html`
-3. Selecciona "Open with Live Server"
+### 3. Publicar en Render
+1. Sube el repositorio a GitHub
+2. En Render: **New → Blueprint** y selecciona el repo (usa `render.yaml`), o **New Web Service**
+3. Build: `npm install` · Start: `node server.js`
+4. En Environment agrega `DATABASE_URL` con el string de Neon
+
+No abras los `.html` como archivo local: la API (`/api/productos`, `/api/mensajes`, `/api/perfil`) necesita el servidor Node.
 
 ## ✨ Funcionalidades Implementadas
 
@@ -160,10 +151,9 @@ El archivo CSS debe ser validado usando el [Validador CSS de W3C](https://jigsaw
 ## 📝 Notas Importantes
 
 ### Limitaciones del Proyecto
-- Este es un proyecto **frontend solamente** - no hay backend ni base de datos
-- Los formularios muestran alertas de simulación - no envían datos reales
-- Las imágenes de productos son de ejemplo
-- La funcionalidad de búsqueda está simulada
+- No hay autenticación de usuarios: las publicaciones se asocian al usuario de ejemplo
+- Las imágenes nuevas se guardan en Neon (base64) para que persistan en Render
+- El contacto al vendedor sigue siendo una simulación
 
 ### Para Producción
 En un proyecto real, se necesitaría:

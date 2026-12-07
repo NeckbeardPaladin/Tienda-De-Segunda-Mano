@@ -23,7 +23,7 @@
 
     <nav>
         <ul>
-            <li><a href="Index.html">Inicio</a></li>
+            <li><a href="index.html">Inicio</a></li>
             <li><a href="categorias.html">Categorías</a></li>
             <li><a href="publicar.html">Publicar Artículo</a></li>
             <li><a href="perfil.html">Mi Perfil</a></li>
@@ -135,7 +135,7 @@
 
     <footer>
         <p>&copy; <span id="year">2025</span> Tienda de Segunda Mano. Todos los derechos reservados.</p>
-        <p><a href="#">Contacto</a> | <a href="#">Términos de Uso</a> | <a href="#">Política de Privacidad</a></p>
+        <p><a href="ayuda.html">Contacto</a> | <a href="ayuda.html">Términos de Uso</a> | <a href="ayuda.html">Política de Privacidad</a></p>
     </footer>
 
     <script src="script.js"></script>
@@ -163,8 +163,10 @@
         function validarContacto(e) {
             e.preventDefault();
             const form = e.target;
-            const mensaje = form.mensaje.value.trim();
+            const nombre = form.nombre.value.trim();
             const email = form.email.value.trim();
+            const mensaje = form.mensaje.value.trim();
+            const asunto = form.asunto.value;
             
             if (mensaje.length < 10) {
                 alert('Por favor escribe un mensaje más detallado (mínimo 10 caracteres)');
@@ -176,10 +178,37 @@
                 return false;
             }
             
-            prevenirDobleEnvio(form);
-            alert('¡Mensaje enviado exitosamente! Te responderemos pronto.');
-            form.reset();
-            return true;
+            if (!asunto || asunto === '') {
+                alert('Por favor selecciona un asunto');
+                return false;
+            }
+            
+            // Enviar formulario con AJAX a contacto.php
+            const formData = new FormData(form);
+            
+            fetch('/api/mensajes', {
+                method: 'POST',
+                body: formData
+            })
+            .then(response => response.json())
+            .then(data => {
+                if (data.success) {
+                    alert(data.message);
+                    form.reset();
+                } else {
+                    alert('Error: ' + (data.message || 'Error desconocido'));
+                }
+            })
+            .catch(error => {
+                alert('Error de conexión con el servidor');
+                console.error('Error:', error);
+            });
+            
+            return false;
+        }
+        
+        function validarEmail(email) {
+            return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
         }
     </script>
 </body>

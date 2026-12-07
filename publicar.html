@@ -23,7 +23,7 @@
 
     <nav>
         <ul>
-            <li><a href="Index.html">Inicio</a></li>
+            <li><a href="index.html">Inicio</a></li>
             <li><a href="categorias.html">Categorías</a></li>
             <li><a href="publicar.html" class="activo">Publicar Artículo</a></li>
             <li><a href="perfil.html">Mi Perfil</a></li>
@@ -102,7 +102,7 @@
 
     <footer>
         <p>&copy; <span id="year">2025</span> Tienda de Segunda Mano. Todos los derechos reservados.</p>
-        <p><a href="#">Contacto</a> | <a href="#">Términos de Uso</a> | <a href="#">Política de Privacidad</a></p>
+        <p><a href="ayuda.html">Contacto</a> | <a href="ayuda.html">Términos de Uso</a> | <a href="ayuda.html">Política de Privacidad</a></p>
     </footer>
 
     <script src="script.js"></script>
@@ -157,9 +157,30 @@
             }
             
             prevenirDobleEnvio(form);
-            alert('¡Artículo publicado exitosamente! (Simulación)');
-            // En un proyecto real, aquí se enviaría al servidor
-            return true;
+            
+            // Enviar formulario con AJAX a publicar.php
+            const formData = new FormData(form);
+            
+            fetch('/api/productos', {
+                method: 'POST',
+                body: formData
+            })
+            .then(response => response.json())
+            .then(data => {
+                if (data.success) {
+                    alert('¡Artículo publicado exitosamente!\nID: ' + data.productoId);
+                    form.reset();
+                    document.getElementById('preview-imagen').innerHTML = '';
+                } else {
+                    alert('Error: ' + (data.message || 'Error desconocido'));
+                }
+            })
+            .catch(error => {
+                alert('Error de conexión con el servidor');
+                console.error('Error:', error);
+            });
+            
+            return false; // Prevenir envío tradicional
         }
     </script>
 </body>

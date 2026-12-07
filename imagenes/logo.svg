@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Logo Tienda de Segunda Mano">
+  <rect width="64" height="64" rx="14" fill="#e67e22"/>
+  <path fill="#fff" d="M16 22h8l3 18h22l5-12H29"/>
+  <circle cx="29" cy="46" r="4" fill="#2c3e50"/>
+  <circle cx="47" cy="46" r="4" fill="#2c3e50"/>
+  <path fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" d="M38 14c4 0 7 3 7 7 0 5-7 9-7 9s-7-4-7-9c0-4 3-7 7-7z"/>
+</svg>

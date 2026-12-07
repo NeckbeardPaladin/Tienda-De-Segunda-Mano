@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Consola Retro">
+  <rect width="400" height="300" fill="#e8f6ef"/>
+  <rect x="70" y="90" width="260" height="130" rx="36" fill="#2c3e50"/>
+  <circle cx="140" cy="155" r="28" fill="#34495e"/>
+  <circle cx="140" cy="155" r="12" fill="#bdc3c7"/>
+  <circle cx="248" cy="148" r="12" fill="#e74c3c"/>
+  <circle cx="276" cy="148" r="12" fill="#f1c40f"/>
+  <circle cx="248" cy="176" r="12" fill="#3498db"/>
+  <circle cx="276" cy="176" r="12" fill="#27ae60"/>
+  <rect x="168" y="168" width="36" height="10" rx="4" fill="#95a5a6"/>
+</svg>
