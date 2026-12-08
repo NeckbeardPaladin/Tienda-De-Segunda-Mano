@@ -5,7 +5,8 @@
 Este proyecto es un sitio web completo de una tienda en línea de segunda mano, desarrollado como parte del curso de desarrollo web. La plataforma permite a los usuarios explorar categorías de productos, publicar artículos para la venta, gestionar su perfil y contactar con soporte.
 
 **Autor:** Eian D. Pérez Vázquez  
-**Tipo de Proyecto:** Tienda en línea (simulación de proceso de compra/venta)
+**Tipo de Proyecto:** Tienda en línea (simulación de proceso de compra/venta)  
+**Asistente de desarrollo:** Cursor (IA) — usado para commits de Git, pushes, despliegue, documentación y correcciones de integración
 
 ## 🎯 Propósito
 

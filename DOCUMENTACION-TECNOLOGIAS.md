@@ -13,6 +13,7 @@ Guía de los **lenguajes**, **librerías** y **servicios** usados en Tienda de S
 | Base de datos | PostgreSQL (Neon) | Productos, usuarios y mensajes |
 | Hosting | Render | Sitio público en la nube |
 | Control de versiones | Git + GitHub | Código y despliegues automáticos |
+| Asistente de desarrollo | Cursor (IA) | Commits, push, despliegue, documentación y correcciones |
 
 **Sitio en producción:** https://tienda-segunda-mano.onrender.com
 
@@ -121,8 +122,20 @@ En el plan gratuito el servicio puede “dormir”; la primera visita tras inact
 | **Neon CLI** | Vincular proyecto, escribir `.env.local` |
 | **Render CLI** | Crear servicio, desplegar, ver deploys |
 | **dotenv / `.env.local`** | Secretos locales (no se suben a Git) |
+| **Cursor (IA)** | Asistencia en desarrollo y flujo de trabajo |
 
 Archivos sensibles ignorados por `.gitignore`: `.env`, `.env.local`, `.neon`, `node_modules/`.
+
+### Cursor (asistente de IA)
+
+Se usó **Cursor** como herramienta de apoyo durante el desarrollo, sobre todo para tareas de flujo de trabajo y automatización, por ejemplo:
+
+- Redactar y ejecutar **commits de Git** y **pushes** a GitHub
+- Preparar el despliegue en **Render** y la conexión con **Neon**
+- Escribir y actualizar **documentación** (como este archivo)
+- Corregir detalles de CSS/imágenes y cablear la API Node con el frontend
+
+Cursor no sustituye el stack de la aplicación (HTML, CSS, JavaScript, Node, PostgreSQL); se usó como **asistente** para acelerar integración, despliegue y mantenimiento del repositorio.
 
 ---
 
@@ -183,6 +196,7 @@ Tienda-De-Segunda-Mano/
 - [Express](https://expressjs.com/)
 - [Neon Docs](https://neon.tech/docs)
 - [Render Docs](https://render.com/docs)
+- [Cursor](https://cursor.com/)
 - [MDN HTML](https://developer.mozilla.org/es/docs/Web/HTML)
 - [MDN CSS](https://developer.mozilla.org/es/docs/Web/CSS)
 - [MDN JavaScript](https://developer.mozilla.org/es/docs/Web/JavaScript)
