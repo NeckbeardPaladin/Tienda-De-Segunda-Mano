@@ -23,6 +23,8 @@ El sitio web consta de **5 páginas principales**:
 
 ## 🛠️ Tecnologías Utilizadas
 
+Documentación completa de lenguajes, librerías y servicios: [DOCUMENTACION-TECNOLOGIAS.md](DOCUMENTACION-TECNOLOGIAS.md)
+
 ### Frontend
 - **HTML5** - Estructura semántica y accesible
 - **CSS3** - Diseño responsivo, animaciones y efectos visuales
